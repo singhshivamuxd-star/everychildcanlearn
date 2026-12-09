@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #1E7A55;
+  --color-on-success: #FFFFFF;
+  --color-warning: #A15C07;
+  --color-on-warning: #FFFFFF;
+  --color-light-primary: #005254;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #146C6E;
+  --color-light-on-primary-container: #9EEAEC;
+  --color-light-secondary: #A23F1A;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD8358;
+  --color-light-on-secondary-container: #6F2000;
+  --color-light-tertiary: #713B1C;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #8E5231;
+  --color-light-on-tertiary-container: #FFD4C0;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F2FBFA;
+  --color-light-on-background: #151D1D;
+  --color-light-surface: #F2FBFA;
+  --color-light-surface-dim: #D3DCDA;
+  --color-light-surface-bright: #F2FBFA;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #ECF5F4;
+  --color-light-surface-container: #E7F0EE;
+  --color-light-surface-container-high: #E1EAE8;
+  --color-light-surface-container-highest: #DBE4E3;
+  --color-light-on-surface: #151D1D;
+  --color-light-surface-variant: #DAE5E4;
+  --color-light-on-surface-variant: #3F4949;
+  --color-light-outline: #6F7979;
+  --color-light-outline-variant: #BEC9C8;
+  --color-light-inverse-surface: #293231;
+  --color-light-inverse-on-surface: #E9F3F1;
+  --color-light-inverse-primary: #88D3D5;
+
+  --font-display: 'Fraunces', serif;
+  --font-headline: 'Fraunces', serif;
+  --font-title: 'Commissioner', sans-serif;
+  --font-body: 'Commissioner', sans-serif;
+  --font-label: 'Commissioner', sans-serif;
+  --font-mono: 'Fragment Mono', monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: #E3ECEA;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.screen-enter {
+  animation: fadeInSlide 0.2s ease-out forwards;
+}
